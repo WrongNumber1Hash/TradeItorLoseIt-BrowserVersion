@@ -2,72 +2,61 @@ File_List.md
 
 ## AI Interaction
 
-1. Ai_feedback.md
-2. anywhere_variant.md
-3. changelog.md
-4. Code_of_Conduct.md
-5. DISCLAIMER.md
-6. error_log.md
-7. examples.md
-8. glossary.md
-9. lang
-10. LICENSE.md
-11. playtesting_with_ai.md
-12. quick_start_new_chat.md
-13. README.md
-14. Resume_Game_Snapshot.md
-15. rules.md
-16. SECURITY.md
-17. session_template.md
-18. Why_This_Changed.md
+1. Ai_feedback.md - How we use GenAI to help code and improve features.
+2. changelog.md - what has changed
+3. Code_of_Conduct.md - How we use the information and design
+4. DISCLAIMER.md - Disclaimer for liability and responsibility for mis-use
+5. error_log.md - errors reported and/or found in playtesting
+6. examples.md
+7. glossary.md
+8. LICENSE.md
+9. playtesting_with_ai.md
+10. quick_start.md
+11. README.md
+12. rules.md
+13. SECURITY.md
+14. Why_This_Changed.md
 
 
 ## Projects
 
-CleanIt
-
-Guess It Ball (Japanese version 日本語）
-
-GuessIt Ball - Play vs a Chatbot - Claude Edition
-
-GuessItBall - Basic Playbook
+TradItorLoseIt
 
 ## Files
 
-To Play Against a Human
-
-*GuessItBall - Basic Playbook*
+To Play Against a Computer Script
 
 Click download now to get access to the following files:
 --
 1. glossary.md
-6.6 kB
 
 2. DISCLAIMER.md
-3 kB
 
 3. LICENSE.md
-3 kB
 
-4. quick_start_new_chat.md
-4.2 kB
+4. quick_start.md
 
-5. rules_3.3.md
-37 kB
+5. features.md
 
 6. instructions.md
-4.9 kB
-
-7. plays.md
-14 kB
-
-8. game-board-guessitball.png
-1.4 MB
-
-*GuessIt Ball - Play vs a Chatbot - Claude Edition*
 
 
+## Versions
 
-## Details
+This is a browser-based game meant to simulate FX trading. On the demo site, players will find different versions.
+
+- Backtest Features
+
+- Trading Session Log
+
+- Google XML and Trading Log
+
+- Setting Game Win Targets
+
+
+
+
+
+
 
 
