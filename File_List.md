@@ -53,6 +53,10 @@ This is a browser-based game meant to simulate FX trading. On the demo site, pla
 
 - Setting Game Win Targets
 
+## Features
+
+
+
 
 
 
