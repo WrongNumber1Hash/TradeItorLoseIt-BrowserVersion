@@ -1,6 +1,3 @@
-## License & Disclaimer
-This game is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
-
 ### Liability Notice
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW (INCLUDING THE LAWS OF JAPAN), 
